@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Погода — Сьогодні</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sun" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="active">Сьогодні</a>
+      <a href="forecast.html">Прогноз</a>
+    </nav>
+    <div class="search">
+      <input id="cityInput" type="text" placeholder="Введіть місто" />
+      <button id="searchBtn">Знайти</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="error" class="error" hidden></p>
+    <div id="loader" class="loader" hidden></div>
+
+    <section id="weatherCard" class="card weather-card" hidden>
+      <h1 id="city"></h1>
+      <div class="main-row">
+        <img id="icon" alt="іконка погоди" />
+        <p id="temp" class="temp"></p>
+      </div>
+      <p id="desc"></p>
+      <p id="feels"></p>
+      <ul class="details">
+        <li>Вологість: <span id="humidity"></span></li>
+        <li>Вітер: <span id="wind"></span></li>
+        <li>Тиск: <span id="pressure"></span></li>
+      </ul>
+    </section>
+  </main>
+
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>
